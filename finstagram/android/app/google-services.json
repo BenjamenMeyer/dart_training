@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "636352292393",
+    "project_id": "utf-b-a1835",
+    "storage_bucket": "utf-b-a1835.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:636352292393:android:835e833d0200ceee6dde38",
+        "android_client_info": {
+          "package_name": "com.example.finstagram"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCKjNmrPduUDdJAY3TlT3lDaPB3ypnNjqg"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

@@ -1,0 +1,21 @@
+{
+  "firebase": {
+    "auth": {
+      "host": "192.168.122.1",
+      "port": 9099,
+      "recaptcha": {
+        "android": "6LfGL7QrAAAAAP2ufbwAchFEKzeyJJJdgBNXYBRa",
+        "ios": "tbd"
+      }
+    },
+    "database": {
+      "host": "192.168.122.1",
+      "port": 9000
+    },
+    "firestore": "192.168.122.1:8080",
+    "storage": {
+      "host": "192.168.122.1",
+      "port": 9199
+    }
+  }
+}
